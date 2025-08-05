@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\jbsch\PycharmProjects\ayna-assignment\train.py", line 25, in <module>
+    for batch in train_loader:
+  File "C:\Users\jbsch\PycharmProjects\ayna-assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 733, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\jbsch\PycharmProjects\ayna-assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 789, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jbsch\PycharmProjects\ayna-assignment\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "C:\Users\jbsch\PycharmProjects\ayna-assignment\dataset.py", line 30, in __getitem__
+    input_img = Image.open(os.path.join(self.inputs_path, item["input"])).convert("RGB")
+                                                          ~~~~^^^^^^^^^
+KeyError: 'input'

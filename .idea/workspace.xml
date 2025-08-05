@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="979a277b-9edd-40f9-ad9a-9d44a23274ed" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/ayna-assignment.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/data.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/inputs/circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/inputs/diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/inputs/hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/inputs/octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/inputs/pentagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/inputs/square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/inputs/star.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/inputs/triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/blue_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/blue_diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/blue_hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/blue_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/blue_pentagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/blue_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/blue_triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/cyan_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/cyan_diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/cyan_hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/cyan_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/cyan_star.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/cyan_triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/green_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/green_diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/green_hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/green_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/green_pentagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/green_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/green_star.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/magenta_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/magenta_diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/magenta_hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/magenta_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/magenta_pentagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/magenta_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/magenta_triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/orange_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/orange_diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/orange_hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/orange_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/orange_pentagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/orange_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/orange_triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/purple_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/purple_diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/purple_hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/purple_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/purple_pentagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/purple_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/purple_star.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/purple_triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/red_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/red_diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/red_hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/red_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/red_pentagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/red_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/red_star.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/red_triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/yellow_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/yellow_diamond.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/yellow_hexagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/yellow_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/yellow_pentagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/training/outputs/yellow_triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/data.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/inputs/octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/inputs/square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/inputs/star.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/inputs/triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/outputs/blue_octagon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/outputs/cyan_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/outputs/green_triangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/outputs/yellow_square.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dataset/validation/outputs/yellow_star.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inference.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/unet_model-150.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/unet_model-250.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/unet_model-50.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/unet_model.pth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193509-ipgy655w/files/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193509-ipgy655w/files/output.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193509-ipgy655w/files/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193509-ipgy655w/files/wandb-metadata.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193509-ipgy655w/files/wandb-summary.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193509-ipgy655w/logs/debug-internal.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193509-ipgy655w/logs/debug.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193509-ipgy655w/run-ipgy655w.wandb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193833-xjw7e3fv/files/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193833-xjw7e3fv/files/output.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193833-xjw7e3fv/files/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193833-xjw7e3fv/files/wandb-metadata.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193833-xjw7e3fv/files/wandb-summary.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193833-xjw7e3fv/logs/debug-internal.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193833-xjw7e3fv/logs/debug.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_193833-xjw7e3fv/run-xjw7e3fv.wandb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_194209-a0l8cd2k/files/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_194209-a0l8cd2k/files/output.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_194209-a0l8cd2k/files/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_194209-a0l8cd2k/files/wandb-metadata.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_194209-a0l8cd2k/files/wandb-summary.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_194209-a0l8cd2k/logs/debug-internal.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_194209-a0l8cd2k/logs/debug.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_194209-a0l8cd2k/run-a0l8cd2k.wandb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_195204-193i4zia/files/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_195204-193i4zia/files/output.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_195204-193i4zia/files/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_195204-193i4zia/files/wandb-metadata.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_195204-193i4zia/files/wandb-summary.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_195204-193i4zia/logs/debug-internal.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_195204-193i4zia/logs/debug.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_195204-193i4zia/run-193i4zia.wandb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_210346-a11nlzfn/files/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_210346-a11nlzfn/files/output.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_210346-a11nlzfn/files/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_210346-a11nlzfn/files/wandb-metadata.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_210346-a11nlzfn/files/wandb-summary.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_210346-a11nlzfn/logs/debug-internal.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_210346-a11nlzfn/logs/debug.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_210346-a11nlzfn/run-a11nlzfn.wandb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_213941-c6wp0nyj/files/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_213941-c6wp0nyj/files/output.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_213941-c6wp0nyj/files/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_213941-c6wp0nyj/files/wandb-metadata.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_213941-c6wp0nyj/files/wandb-summary.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_213941-c6wp0nyj/logs/debug-internal.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_213941-c6wp0nyj/logs/debug.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wandb/run-20250805_213941-c6wp0nyj/run-c6wp0nyj.wandb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="30ry2TGTecp4vmvxcDY6eic9eOr" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/jbsch/PycharmProjects/ayna-assignment/models",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\jbsch\PycharmProjects\ayna-assignment\models" />
+      <recent name="C:\Users\jbsch\PycharmProjects\ayna-assignment" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\jbsch\PycharmProjects\ayna-assignment\models" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-5b207ade9991-746f403e7f0c-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.17890.14" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="979a277b-9edd-40f9-ad9a-9d44a23274ed" name="Changes" comment="" />
+      <created>1754399779182</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754399779182</updated>
+    </task>
+    <servers />
+  </component>
+</project>

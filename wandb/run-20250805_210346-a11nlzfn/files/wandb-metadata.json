@@ -1,0 +1,24 @@
+{
+  "os": "Windows-11-10.0.26100-SP0",
+  "python": "CPython 3.12.3",
+  "startedAt": "2025-08-05T15:33:46.073127Z",
+  "program": "C:\\Users\\jbsch\\PycharmProjects\\ayna-assignment\\train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "email": "ankanapari2023@gmail.com",
+  "root": "C:\\Users\\jbsch\\PycharmProjects\\ayna-assignment",
+  "host": "DESKTOP-SRA9U5I",
+  "executable": "C:\\Users\\jbsch\\PycharmProjects\\ayna-assignment\\.venv\\Scripts\\python.exe",
+  "cpu_count": 10,
+  "cpu_count_logical": 12,
+  "disk": {
+    "/": {
+      "total": "301031485440",
+      "used": "229831786496"
+    }
+  },
+  "memory": {
+    "total": "8204357632"
+  },
+  "writerId": "huxlu7zddgjz1qa308bxns1ckihaufbv"
+}

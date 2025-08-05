@@ -1,0 +1,14 @@
+{"time":"2025-08-05T21:03:47.2678308+05:30","level":"INFO","msg":"stream: starting","core version":"0.21.0"}
+{"time":"2025-08-05T21:03:48.3202393+05:30","level":"INFO","msg":"stream: created new stream","id":"a11nlzfn"}
+{"time":"2025-08-05T21:03:48.3202393+05:30","level":"INFO","msg":"stream: started","id":"a11nlzfn"}
+{"time":"2025-08-05T21:03:48.3223086+05:30","level":"INFO","msg":"writer: Do: started","stream_id":"a11nlzfn"}
+{"time":"2025-08-05T21:03:48.3243159+05:30","level":"INFO","msg":"sender: started","stream_id":"a11nlzfn"}
+{"time":"2025-08-05T21:03:48.3251209+05:30","level":"INFO","msg":"handler: started","stream_id":"a11nlzfn"}
+{"time":"2025-08-05T21:15:53.5445303+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/ankanapari2023-iit-kharagpur/ayna-ml-assignment/a11nlzfn/file_stream\": dial tcp: lookup api.wandb.ai: no such host"}
+{"time":"2025-08-05T21:31:44.1160202+05:30","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/ankanapari2023-iit-kharagpur/ayna-ml-assignment/a11nlzfn/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2025-08-05T21:38:22.2062951+05:30","level":"INFO","msg":"stream: closing","id":"a11nlzfn"}
+{"time":"2025-08-05T21:38:23.4952483+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-05T21:38:24.0192651+05:30","level":"INFO","msg":"handler: closed","stream_id":"a11nlzfn"}
+{"time":"2025-08-05T21:38:24.0192651+05:30","level":"INFO","msg":"sender: closed","stream_id":"a11nlzfn"}
+{"time":"2025-08-05T21:38:24.0192651+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":"a11nlzfn"}
+{"time":"2025-08-05T21:38:24.0198547+05:30","level":"INFO","msg":"stream: closed","id":"a11nlzfn"}

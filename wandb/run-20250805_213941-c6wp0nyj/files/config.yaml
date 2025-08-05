@@ -1,0 +1,39 @@
+_wandb:
+    value:
+        cli_version: 0.21.0
+        e:
+            n8wqjzsbfmv2v5l79ax950qdljbghkll:
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 10
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "301031485440"
+                        used: "229772419072"
+                email: ankanapari2023@gmail.com
+                executable: C:\Users\jbsch\PycharmProjects\ayna-assignment\.venv\Scripts\python.exe
+                host: DESKTOP-SRA9U5I
+                memory:
+                    total: "8204357632"
+                os: Windows-11-10.0.26100-SP0
+                program: C:\Users\jbsch\PycharmProjects\ayna-assignment\train.py
+                python: CPython 3.12.3
+                root: C:\Users\jbsch\PycharmProjects\ayna-assignment
+                startedAt: "2025-08-05T16:09:41.452309Z"
+                writerId: n8wqjzsbfmv2v5l79ax950qdljbghkll
+        m: []
+        python_version: 3.12.3
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "4": 3.12.3
+            "5": 0.21.0
+            "8":
+                - 3
+            "12": 0.21.0
+            "13": windows-amd64

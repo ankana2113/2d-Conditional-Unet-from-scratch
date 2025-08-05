@@ -1,0 +1,12 @@
+{"time":"2025-08-05T19:35:11.4016162+05:30","level":"INFO","msg":"stream: starting","core version":"0.21.0"}
+{"time":"2025-08-05T19:35:13.041244+05:30","level":"INFO","msg":"stream: created new stream","id":"ipgy655w"}
+{"time":"2025-08-05T19:35:13.041244+05:30","level":"INFO","msg":"stream: started","id":"ipgy655w"}
+{"time":"2025-08-05T19:35:13.041244+05:30","level":"INFO","msg":"writer: Do: started","stream_id":"ipgy655w"}
+{"time":"2025-08-05T19:35:13.041244+05:30","level":"INFO","msg":"sender: started","stream_id":"ipgy655w"}
+{"time":"2025-08-05T19:35:13.041244+05:30","level":"INFO","msg":"handler: started","stream_id":"ipgy655w"}
+{"time":"2025-08-05T19:35:14.062113+05:30","level":"INFO","msg":"stream: closing","id":"ipgy655w"}
+{"time":"2025-08-05T19:35:15.4846512+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-08-05T19:35:16.0995997+05:30","level":"INFO","msg":"handler: closed","stream_id":"ipgy655w"}
+{"time":"2025-08-05T19:35:16.0995997+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":"ipgy655w"}
+{"time":"2025-08-05T19:35:16.1000539+05:30","level":"INFO","msg":"sender: closed","stream_id":"ipgy655w"}
+{"time":"2025-08-05T19:35:16.1005579+05:30","level":"INFO","msg":"stream: closed","id":"ipgy655w"}
